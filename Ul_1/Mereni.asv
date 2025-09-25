@@ -1,0 +1,21 @@
+classdef Mereni
+    properties
+        id (1,1) int 
+        time (1,1) int
+        temp (1,1) float
+        const 
+        mereni (:,1)
+        mereni_prum = mean(mereni)
+    end
+
+    % methods
+    %     function obj = Mereni(id, time, temp, const, mereni)
+    %         obj.id = id;
+    %         obj.time = time;
+    %         obj.temp = temp;
+    %         obj.const = const;
+    %         obj.mereni = mereni;
+    %         obj.mereni_prum = mereni_prum;
+    %     end
+    % end
+end
